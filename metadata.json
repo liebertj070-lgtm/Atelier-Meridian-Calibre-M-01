@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Meridian — Calibre M-01",
+  "description": "An interactive, scroll-driven 3D horological study of the Atelier Meridian Calibre M-01 skeleton flying tourbillon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
